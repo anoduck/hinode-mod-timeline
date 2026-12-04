@@ -54,7 +54,7 @@
     "@knight-lab/timelinejs": "^3.9.13",
     "@semantic-release/exec": "^7.1.0",
     "@semantic-release/git": "^11.0.1",
-    "commitizen": "^4.3.2",
+    "commitizen": "^5.0.0",
     "cpy-cli": "^7.0.0",
     "cz-conventional-changelog": "^3.3.0",
     "diff": "^9.0.0",
